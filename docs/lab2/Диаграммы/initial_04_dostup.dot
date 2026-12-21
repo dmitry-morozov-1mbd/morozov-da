@@ -1,0 +1,26 @@
+digraph G {
+graph [bgcolor="white",rankdir=LR,pad=.15,nodesep=.19,ranksep=.46,splines=polyline];
+node [fontname="DejaVu Sans",fontsize=12,style=filled];
+edge [fontname="DejaVu Sans",fontsize=10,color="#263849",arrowsize=.7];
+a [shape=plaintext,style="",label="«actor»\nАдминистратор\nмастерской"];
+e [shape=plaintext,style="",label="«actor»\n«МойСклад»"];
+m [shape=plaintext,style="",label="«actor»\nМастер"];
+r [shape=plaintext,style="",label="«actor»\nРуководитель"];
+s [shape=plaintext,style="",label="«actor»\nСистемный\nадминистратор"];
+u [shape=plaintext,style="",label="«actor»\nПользователь RIDE\nACTION Service"];
+subgraph cluster_sys {label="RIDE ACTION Service";fontname="DejaVu Sans";fontsize=13;color="#6D8298";
+u1 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-01\nВойти в систему"];
+u16 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-16\nУправлять учётными\nзаписями"];
+u17 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-17\nНастроить БД и интеграцию"];
+u18 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-18\nПроверить резервное\nкопирование"];
+}
+u -> u1 [dir=none];
+s -> u16 [dir=none];
+s -> u17 [dir=none];
+e -> u17 [dir=none];
+s -> u18 [dir=none];
+a -> u [arrowhead=empty,constraint=false];
+m -> u [arrowhead=empty,constraint=false];
+r -> u [arrowhead=empty,constraint=false];
+s -> u [arrowhead=empty,constraint=false];
+}

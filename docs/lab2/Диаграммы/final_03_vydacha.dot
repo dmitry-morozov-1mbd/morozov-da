@@ -1,0 +1,16 @@
+digraph G {
+graph [bgcolor="white",rankdir=LR,pad=.15,nodesep=.19,ranksep=.46,splines=polyline];
+node [fontname="DejaVu Sans",fontsize=12,style=filled];
+edge [fontname="DejaVu Sans",fontsize=10,color="#263849",arrowsize=.7];
+a [shape=plaintext,style="",label="«actor»\nАдминистратор\nмастерской"];
+e [shape=plaintext,style="",label="«actor»\n«МойСклад»"];
+r [shape=plaintext,style="",label="«actor»\nРуководитель"];
+subgraph cluster_sys {label="RIDE ACTION Service";fontname="DejaVu Sans";fontsize=13;color="#6D8298";
+u13 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-13\nВыдать и закрыть заказ\nТочка: EP-13"];
+u19 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-19\nСогласовать списание\nдеталей"];
+}
+a -> u13 [dir=none];
+r -> u13 [dir=none];
+e -> u19 [dir=none];
+u19 -> u13 [style=dashed,label="«extend»\nEP-13",arrowhead=open];
+}

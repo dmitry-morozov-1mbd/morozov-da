@@ -1,0 +1,28 @@
+digraph G {
+graph [bgcolor="white",rankdir=LR,pad=.15,nodesep=.19,ranksep=.46,splines=polyline];
+node [fontname="DejaVu Sans",fontsize=12,style=filled];
+edge [fontname="DejaVu Sans",fontsize=10,color="#263849",arrowsize=.7];
+a [shape=plaintext,style="",label="«actor»\nАдминистратор\nмастерской"];
+e [shape=plaintext,style="",label="«actor»\n«МойСклад»"];
+r [shape=plaintext,style="",label="«actor»\nРуководитель"];
+subgraph cluster_sys {label="RIDE ACTION Service";fontname="DejaVu Sans";fontsize=13;color="#6D8298";
+u2 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-02\nНайти и выбрать клиента"];
+u3 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-03\nЗарегистрировать клиента"];
+u4 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-04\nВыбрать карточку самоката"];
+u5 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-05\nОформить заказ на ремонт"];
+u6 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-06\nУказать основание\nгарантии"];
+u12 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-12\nСохранить данные договора"];
+u14 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-14\nПросмотреть историю\nобслуживания"];
+u20 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-20\nЗарегистрировать карточку\nсамоката"];
+}
+a -> u2 [dir=none];
+e -> u2 [dir=none];
+a -> u3 [dir=none];
+a -> u4 [dir=none];
+a -> u5 [dir=none];
+a -> u6 [dir=none];
+a -> u12 [dir=none];
+a -> u14 [dir=none];
+r -> u14 [dir=none];
+a -> u20 [dir=none];
+}

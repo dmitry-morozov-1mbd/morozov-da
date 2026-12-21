@@ -1,0 +1,29 @@
+digraph G {
+graph [bgcolor="white",rankdir=LR,pad=.15,nodesep=.19,ranksep=.46,splines=polyline];
+node [fontname="DejaVu Sans",fontsize=12,style=filled];
+edge [fontname="DejaVu Sans",fontsize=10,color="#263849",arrowsize=.7];
+a [shape=plaintext,style="",label="«actor»\nАдминистратор\nмастерской"];
+m [shape=plaintext,style="",label="«actor»\nМастер"];
+r [shape=plaintext,style="",label="«actor»\nРуководитель"];
+subgraph cluster_sys {label="RIDE ACTION Service";fontname="DejaVu Sans";fontsize=13;color="#6D8298";
+u7 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-07\nИзменить состав услуг"];
+u8 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-08\nИзменить состав деталей"];
+u9 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-09\nНазначить мастера"];
+u10 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-10\nПросмотреть назначенные\nзаказы"];
+u11 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-11\nИзменить статус ремонта"];
+u15 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-15\nПросмотреть и\nотфильтровать заказы"];
+u21 [shape=ellipse,fillcolor="#eef4f9",color="#345270",label="UC-21\nПересчитать стоимость\nремонта"];
+}
+a -> u7 [dir=none];
+m -> u7 [dir=none];
+a -> u8 [dir=none];
+m -> u8 [dir=none];
+a -> u9 [dir=none];
+r -> u9 [dir=none];
+m -> u10 [dir=none];
+a -> u11 [dir=none];
+m -> u11 [dir=none];
+r -> u11 [dir=none];
+a -> u15 [dir=none];
+r -> u15 [dir=none];
+}
