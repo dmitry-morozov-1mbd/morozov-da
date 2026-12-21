@@ -1,0 +1,23 @@
+﻿<Window x:Class="SimpleWpfAppMorozovDA.MainWindowMorozovDA"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    Title="RIDE ACTION | MorozovDA" Width="594" Height="325"
+    WindowStartupLocation="CenterScreen" ResizeMode="CanMinimize">
+    <Grid Margin="28">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/><RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/><RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <TextBlock Text="Проверка заказ-наряда" FontSize="22" FontWeight="SemiBold" Foreground="#25344C" />
+        <StackPanel Grid.Row="1" VerticalAlignment="Center">
+            <TextBlock x:Name="statusMorozovDA" Text="Заказ-наряд № 24 готов к проверке" FontSize="15"/>
+            <ProgressBar x:Name="progressBarMorozovDA" Maximum="10000" Height="13"
+                         Margin="0,9,0,0" Foreground="#206C98"/>
+        </StackPanel>
+        <CheckBox x:Name="readyMorozovDA" Grid.Row="2" IsEnabled="False"
+                  Content="Подтвердить результат" FontSize="15"/>
+        <Button x:Name="buttonAMorozovDA" AutomationProperties.AutomationId="buttonAMorozovDA"
+                Grid.Row="3" Margin="0,13,0,0" Padding="19,7" FontSize="15" Background="#D6EAFC" HorizontalAlignment="Left"
+                Content="Начать проверку" Click="StartCheckMorozovDA" />
+    </Grid>
+</Window>
