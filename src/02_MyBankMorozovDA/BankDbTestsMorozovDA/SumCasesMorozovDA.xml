@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ExamplesMorozovDA>
+  <SumCaseMorozovDA>
+    <FirstMorozovDA>34</FirstMorozovDA>
+    <SecondMorozovDA>8</SecondMorozovDA>
+    <ExpectedMorozovDA>42</ExpectedMorozovDA>
+  </SumCaseMorozovDA>
+  <SumCaseMorozovDA>
+    <FirstMorozovDA>-17</FirstMorozovDA>
+    <SecondMorozovDA>5</SecondMorozovDA>
+    <ExpectedMorozovDA>-12</ExpectedMorozovDA>
+  </SumCaseMorozovDA>
+  <SumCaseMorozovDA>
+    <FirstMorozovDA>25</FirstMorozovDA>
+    <SecondMorozovDA>0</SecondMorozovDA>
+    <ExpectedMorozovDA>25</ExpectedMorozovDA>
+  </SumCaseMorozovDA>
+  <SumCaseMorozovDA>
+    <FirstMorozovDA>34</FirstMorozovDA>
+    <SecondMorozovDA>-8</SecondMorozovDA>
+    <ExpectedMorozovDA>26</ExpectedMorozovDA>
+  </SumCaseMorozovDA>
+  <SumCaseMorozovDA>
+    <FirstMorozovDA>-17</FirstMorozovDA>
+    <SecondMorozovDA>-5</SecondMorozovDA>
+    <ExpectedMorozovDA>-22</ExpectedMorozovDA>
+  </SumCaseMorozovDA>
+</ExamplesMorozovDA>
